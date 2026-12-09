@@ -1,7 +1,6 @@
 {
   "note": "Fill the empty values after the accounts, Metricool brand and repo exist. Until REPO, METRICOOL_BRAND_ID and ACCOUNTS are filled, the daily task runs setup only and posts nothing.",
-  "REPO": "",
-  "METRICOOL_BRAND_ID": "8697368",
+  "REPO": "RF3res/cut-quarter",
   "CHANNEL_NAME": "Cut Quarter",
   "VOICE_ID": "JBFqnCBsd6RMkjVDRZzb",
   "VOICE_NAME": "George - warm British male (ElevenLabs premade; confirm with tools/list_voices.py)",
@@ -13,5 +12,11 @@
   },
   "STYLE": "color-coded-mechanism",
   "POST_TIME": "13:00 America/New_York",
-  "METRICOOL_USER_ID": "6890819"
+  "PUBLISHING": {
+    "youtube": "Buffer (MCP)",
+    "tiktok": "Buffer (MCP)",
+    "instagram": "Buffer (MCP)",
+    "facebook": "GitHub Actions workflow facebook.yml -> Graph API Reels (secrets FB_PAGE_ID, FB_PAGE_TOKEN)"
+  },
+  "METRICOOL_NOTE": "Metricool brand 8697368 (account 6890819) exists with all four networks but is not reachable from Claude (connector is on the Peekside account); not used for publishing."
 }

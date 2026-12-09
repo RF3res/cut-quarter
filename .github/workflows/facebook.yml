@@ -1,0 +1,38 @@
+name: Post Reel to Facebook Page
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Path of the mp4 in the repo (e.g. videos/001.mp4) or a public https URL"
+        required: true
+      caption:
+        description: "Caption"
+        required: true
+      draft:
+        description: "Upload as draft only (test)"
+        type: boolean
+        default: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          VIDEO: ${{ inputs.video }}
+          CAPTION: ${{ inputs.caption }}
+        run: |
+          DRAFT=""
+          if [ "${{ inputs.draft }}" = "true" ]; then DRAFT="--draft"; fi
+          if [[ "$VIDEO" == https://* ]]; then
+            python tools/post_facebook.py --video-url "$VIDEO" --caption "$CAPTION" $DRAFT
+          else
+            python tools/post_facebook.py --video "$VIDEO" --caption "$CAPTION" $DRAFT
+          fi
