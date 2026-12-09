@@ -14,7 +14,7 @@ const deg = d => d * Math.PI / 180;
 const PAL = { paper: '#F3F0EA', neutral: '#DDD8CF', ink: '#25282D', grey: '#7A756D', power: '#E6B94F', trans: '#79B09F', reg: '#8A97D4', accent: '#E8472A', dark: '#B9B3A8' };
 
 // ───────────── timeline (voice durations drive everything) ─────────────
-const DUR = [2.653, 3.473, 4.133, 3.999, 4.016, 2.046, 6.647, 4.642, 4.511, 2.543];
+const DUR = [2.157, 3.396, 3.902, 3.771, 3.796, 1.595, 6.234, 4.29, 4.41, 2.102];
 const TXT = ["Why are train wheels shaped like cones?", "Take the cone away. Watch a flat wheel on a curve.", "Both wheels are fixed to one axle, so they always turn together.", "But the outer rail is longer. That wheel must travel further.", "A flat wheel can't. It drags, grinds, and fights the rail.", "Now add a gentle slope.", "The axle drifts outward, and the outer wheel rolls on a wider part. More distance, same turns.", "On straight track, the same slope centres it again. No steering needed.", "Next time you ride, feel that gentle sway. That's the cone at work.", "And that's why train wheels are cones."];
 const S = []; { let t = 0.1; DUR.forEach(d => { S.push(t); t += d + 0.15; }); }
 const END = S[9] + DUR[9] + 0.4;
@@ -250,7 +250,7 @@ const slider = mk('left:70px;top:1262px;width:940px;height:96px;opacity:0',
    <div id="knob" style="position:absolute;top:30px;width:34px;height:34px;border-radius:17px;background:#E8472A"></div>
    <div id="val" style="position:absolute;left:790px;top:24px;font-weight:800;font-size:44px;font-family:Inter"></div>`);
 const knob = slider.querySelector('#knob'), fill = slider.querySelector('#fill'), val = slider.querySelector('#val');
-const big = mk('left:70px;top:1196px;width:940px;text-align:center;font-weight:800;font-size:118px;letter-spacing:-2px;color:#E8472A;opacity:0');
+const big = mk('left:70px;top:430px;width:940px;text-align:center;font-weight:800;font-size:118px;letter-spacing:-2px;color:#E8472A;opacity:0');
 
 const LABELS = [];   // {id, t0, t1, name, line, col, anchor:()=>[x,y,z], dx, dy, w}
 const L = (id, t0, t1, name, line, col, anchor, dx, dy, w = 420) => {
@@ -303,10 +303,11 @@ function placeSet(W_, t, sAt, y, gam) {
   return { th, p, l, ax };
 }
 function frame(t) {
-  const s = SPEED * t, y = lateralAt(t), gam = gammaAt(t);
+  const tv = t >= S[9] ? t - END : t;   // last shot: the train approaches again, so the final frame meets frame 0 exactly
+  const s = SPEED * tv, y = lateralAt(tv), gam = gammaAt(tv);
   shapeTreads(gam);
   const A = placeSet(SETS[0], t, s, y, gam);
-  for (let i = 1; i < SETS.length; i++) placeSet(SETS[i], t, s - SET_S[i], lateralAt(t - SET_S[i] / SPEED), gam);
+  for (let i = 1; i < SETS.length; i++) placeSet(SETS[i], t, s - SET_S[i], lateralAt(tv - SET_S[i] / SPEED), gam);
   Object.assign(ST, { s, th: A.th, p: A.p, l: A.l, y, gam, axH: A.ax });
   // the train: each car sits on its two sets; lifts away in shot B, lands in shot H with a small settle, sways after
   {
@@ -314,7 +315,7 @@ function frame(t) {
     const bounce = t > S[8] + 0.8 ? 0.5 * Math.exp(-(t - S[8] - 0.8) * 7) * Math.sin((t - S[8] - 0.8) * 30) : 0;
     const lift = 420 * Math.pow(Math.max(up, dn), 1.6) + bounce;
     TRAIN.visible = lift < 360;
-    const sway = t > S[8] ? deg(1.2) * Math.sin((t - S[8]) * 2 * Math.PI * 0.6) * Math.exp(-(t - S[8]) * 0.35) * clamp((t - S[8] - 0.7) / 0.6) : 0;
+    const sway = t > S[8] ? deg(1.2) * Math.sin((t - S[8]) * 2 * Math.PI * 0.6) * Math.exp(-(t - S[8]) * 0.35) * clamp((t - S[8] - 0.7) / 0.6) * (1 - ss(seg(t, S[9], END - 0.3))) : 0;
     for (const c of CARS) {
       const a = SETS[c.front].yaw.position, b = SETS[c.rear].yaw.position;
       c.yawG.position.set((a.x + b.x) / 2, RAILTOP + 2 * R0 + 1.4 + lift, (a.z + b.z) / 2); c.yawG.rotation.y = Math.atan2(a.x - b.x, a.z - b.z);
@@ -340,7 +341,7 @@ function frame(t) {
   lightView.value.copy(LIGHT).transformDirection(camera.matrixWorldInverse);
   post.render();
   // overlay
-  rule.style.width = (940 * ss(seg(t, 0.1, 1.0))) + 'px';
+  rule.style.width = (940 * ss(seg(t, 0.1, 1.0)) * (1 - ss(seg(t, END - 0.5, END)))) + 'px';
   for (const b of LABELS) {
     const a = fade(t, b.t0, b.t1, 0.1);
     b.el.style.opacity = a; b.dot.setAttribute('opacity', a); b.ln.setAttribute('opacity', a);
