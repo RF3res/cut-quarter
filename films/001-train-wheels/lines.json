@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Why are train wheels shaped like cones?",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v2",
+  "text": "Take the cone away. Watch a flat wheel on a curve.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v3",
+  "text": "Both wheels are fixed to one axle, so they always turn together.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v4",
+  "text": "But the outer rail is longer. That wheel must travel further.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v5",
+  "text": "A flat wheel can't. It drags, grinds, and fights the rail.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v6",
+  "text": "Now add a gentle slope.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v7",
+  "text": "The axle drifts outward, and the outer wheel rolls on a wider part. More distance, same turns.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v8",
+  "text": "On straight track, the same slope centres it again. No steering needed.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v9",
+  "text": "Next time you ride, feel that gentle sway. That's the cone at work.",
+  "voice": "bm_george",
+  "speed": 0.97
+ },
+ {
+  "id": "v10",
+  "text": "And that's why train wheels are cones.",
+  "voice": "bm_george",
+  "speed": 0.97
+ }
+]

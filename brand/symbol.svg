@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <pattern id="h" patternUnits="userSpaceOnUse" width="26" height="26" patternTransform="rotate(45)">
+      <rect width="26" height="26" fill="#F3F0EA"/><line x1="0" y1="0" x2="0" y2="26" stroke="#25282D" stroke-width="6"/>
+    </pattern>
+    <clipPath id="rest"><path d="M0 0H500V500H1000V1000H0Z"/></clipPath>
+  </defs>
+  <rect width="1000" height="1000" fill="#F3F0EA"/>
+  <circle cx="500" cy="500" r="420" fill="none" stroke="#25282D" stroke-width="40"/>
+  <circle cx="500" cy="500" r="345" fill="#25282D" clip-path="url(#rest)"/>
+  <path d="M500 500V110A390 390 0 0 1 890 500Z" fill="url(#h)" stroke="#25282D" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M545 455V195A260 260 0 0 1 805 455Z" fill="#E8472A" stroke="#25282D" stroke-width="14" stroke-linejoin="round"/>
+  <circle cx="500" cy="500" r="92" fill="#F3F0EA" clip-path="url(#rest)"/>
+</svg>

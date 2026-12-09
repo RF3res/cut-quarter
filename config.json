@@ -1,0 +1,17 @@
+{
+  "note": "Fill the empty values after the accounts, Metricool brand and repo exist. Until REPO, METRICOOL_BRAND_ID and ACCOUNTS are filled, the daily task runs setup only and posts nothing.",
+  "REPO": "",
+  "METRICOOL_BRAND_ID": "8697368",
+  "CHANNEL_NAME": "Cut Quarter",
+  "VOICE_ID": "JBFqnCBsd6RMkjVDRZzb",
+  "VOICE_NAME": "George - warm British male (ElevenLabs premade; confirm with tools/list_voices.py)",
+  "ACCOUNTS": {
+    "facebook": "https://www.facebook.com/cutquarter",
+    "instagram": "https://www.instagram.com/cutquarter",
+    "youtube": "https://www.youtube.com/@cutquarter (UCZqPjKlvPC4j5wLVjwWF_BA)",
+    "tiktok": "https://www.tiktok.com/@cutquarter"
+  },
+  "STYLE": "color-coded-mechanism",
+  "POST_TIME": "13:00 America/New_York",
+  "METRICOOL_USER_ID": "6890819"
+}
