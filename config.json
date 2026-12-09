@@ -18,5 +18,24 @@
     "instagram": "Buffer (MCP)",
     "facebook": "GitHub Actions workflow facebook.yml -> Graph API Reels (secrets FB_PAGE_ID, FB_PAGE_TOKEN)"
   },
-  "METRICOOL_NOTE": "Metricool brand 8697368 (account 6890819) exists with all four networks but is not reachable from Claude (connector is on the Peekside account); not used for publishing."
+  "METRICOOL_NOTE": "Metricool brand 8697368 (account 6890819) exists with all four networks but is not reachable from Claude (connector is on the Peekside account); not used for publishing.",
+  "BUFFER": {
+    "organizationId": "6b18c1bf35b9ee126fefa388",
+    "timezone": "Africa/Cairo",
+    "channels": {
+      "youtube": "6b18c2625ead0a865d657601",
+      "tiktok": "6b18c2465ead0a865d657551",
+      "instagram": "6b18c1f65ead0a865d657332"
+    },
+    "free_plan_limits": "3 channels, 10 scheduled posts per channel at a time"
+  },
+  "FACEBOOK": {
+    "page_id": "1552721614588084",
+    "app": "Cut Quarter Publisher (984920787775096)",
+    "workflow": ".github/workflows/facebook.yml",
+    "secrets": [
+      "FB_PAGE_ID",
+      "FB_PAGE_TOKEN"
+    ]
+  }
 }
