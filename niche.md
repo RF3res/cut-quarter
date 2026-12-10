@@ -82,3 +82,6 @@ Every video is built from several shots, never one continuous view.
 Anything the owner asks for on one video applies to every later video unless he says otherwise.
 - Real objects are modelled with their real, recognisable shape (a sleek high-speed train with a nose, windows, livery and several cars), never plain boxes. The livery may use real-world colours; the colour code (yellow energy, grey-green transmission, grey-violet control, red-orange accent) stays on the mechanism parts.
 - Several shots per video (see Pacing rule).
+
+## Facebook publishing rule (decided by owner 2026-12-10)
+GitHub's hourly cron never ran, so do not rely on it. For every new video: when scheduling it on Buffer, also set a send_later reminder for 1 minute before its due time. When it fires, dispatch the "Post Reel to Facebook Page" workflow (facebook.yml) via REST (gh api -X POST .../actions/workflows/facebook.yml/dispatches), confirm it succeeded, and tell the owner at once if it fails. If Facebook is missed even once, switch to: owner posts manually, agent prepares file and caption.
