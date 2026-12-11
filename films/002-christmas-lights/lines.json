@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "One dead bulb used to kill a whole string of lights. Why doesn't it now?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "The bulbs sit in one loop, one after another. Current has a single path.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "Break one filament, and the loop opens. Every bulb goes dark.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "So each bulb hides a tiny rescue wire, wrapped around its two posts.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "It has a thin coating, so while the filament works, current ignores it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "When the filament snaps, the full line voltage lands on that coating.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "The coating breaks down, and the wire takes over the job.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "The loop closes again. The rest keep glowing.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Each bulb left works a little harder, so swap the dead one soon.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "That's the hidden wire in your Christmas lights.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
