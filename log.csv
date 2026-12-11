@@ -1,3 +1,3 @@
 date,slug,topic,duration_s,word_count,hook_text,metricool_post_id
 2026-12-09,001-train-wheels,Why are train wheels shaped like cones?,37.5,108,WHY ARE TRAIN WHEELS CONES?,buffer:6b193f59694bad4bcb252fc6|6b193f5a8fd0331f8f688e22|6b193f5a76780be08da97a20;fb:queue
-2026-12-11,002-christmas-lights,One dead bulb used to kill a whole string of lights,39.7,101,ONE DEAD BULB; LIGHTS STILL ON?,buffer:pending;fb:reminder
+2026-12-11,002-christmas-lights,One dead bulb used to kill a whole string of lights,39.7,101,ONE DEAD BULB; LIGHTS STILL ON?,buffer:6b1c2df52db604a50890a71e|6b1c2df58f298016c6519749|6b1c2df6493a6639d485b4f4;fb:dispatch-run-48842423373
