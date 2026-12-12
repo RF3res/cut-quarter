@@ -1,486 +1,488 @@
 {
- "note": "Topic queue for the Cut Quarter daily video. The daily task takes the pending item with the lowest priority (missing = 50), ties by list order, and marks it done with the date in the same commit as the video. Seasonal items carry a date window in their note; the weekly review may reorder (priority), add or drop items. Pillars: hidden-features, shape, steer, standard.",
- "topics": [
-  {
-   "id": 1,
-   "hook": "One dead bulb used to kill the whole string of Christmas lights. Here's why",
-   "pillar": "hidden-features",
-   "status": "done",
-   "priority": 1,
-   "note": "Seasonal, air before Dec 25. Series circuits; shunt wire inside each mini bulb that bridges a dead filament. Air before Dec 25.",
-   "date": "2026-12-11"
-  },
-  {
-   "id": 2,
-   "hook": "Why are train wheels shaped like cones?",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 2,
-   "note": "Tapered wheel tread on a fixed axle self-centres and lets the outer wheel travel further in curves (Feynman's explanation). No flange-rubbing myth."
-  },
-  {
-   "id": 3,
-   "hook": "Those black dots on your windscreen aren't decoration",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 3,
-   "note": "Ceramic frit band: protects urethane adhesive from UV, gives a rough surface for glue, dot gradient eases the heat transition. Sources: windshield makers."
-  },
-  {
-   "id": 4,
-   "hook": "Why salt stops melting ice when it gets really cold",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 4,
-   "note": "Seasonal winter. Freezing-point depression; plain rock salt loses effectiveness around -10 C / 15 F. Explain why, no DIY advice."
-  },
-  {
-   "id": 5,
-   "hook": "There's a tiny hole in every plane window. Why?",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 5,
-   "note": "Breather/bleed hole in the middle pane equalises pressure so the outer pane takes the load; reduces fogging. Sources: Boeing/airline engineers."
-  },
-  {
-   "id": 6,
-   "hook": "The tiny arrow next to your fuel gauge",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 6,
-   "note": "Arrow points to the side of the car with the fuel door. Name the source (car makers / auto press); no brand logos."
-  },
-  {
-   "id": 7,
-   "hook": "Why are Pringles shaped like a saddle?",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 7,
-   "note": "Hyperbolic paraboloid: strong in thin form, stacks neatly in a tube. Mention brand as plain fact only, no logo."
-  },
-  {
-   "id": 8,
-   "hook": "What's the tiny pocket in your jeans for?",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 8,
-   "note": "Watch pocket for pocket watches (1870s workwear); copper rivets reinforce stress points (1873 patent)."
-  },
-  {
-   "id": 9,
-   "hook": "Golf balls have dimples for a reason",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 9,
-   "note": "Dimples trip the boundary layer to turbulent, shrinking the wake and drag; smooth ball flies about half as far."
-  },
-  {
-   "id": 10,
-   "hook": "Why do coins have ridges on the edge?",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 10,
-   "note": "Reeding stopped clipping/shaving of precious-metal coins (Newton at the Royal Mint); now also helps blind users tell coins apart."
-  },
-  {
-   "id": 11,
-   "hook": "Why do soda bottles have five little feet?",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 11,
-   "note": "Petaloid base lets a thin PET bottle resist internal carbonation pressure and still stand flat."
-  },
-  {
-   "id": 12,
-   "hook": "Why there's a hole in your pen cap",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 12,
-   "note": "Many caps are vented so air can pass if swallowed (choking safety standard ISO 11540). State the fact, no medical advice."
-  },
-  {
-   "id": 13,
-   "hook": "Why stop signs are octagons",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 13,
-   "note": "Unique shape recognisable from behind and when covered in snow; US 1920s shape system (more sides = more danger)."
-  },
-  {
-   "id": 14,
-   "hook": "Those coloured squares on toothpaste tubes aren't what you think",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 14,
-   "note": "Myth (natural vs chemical) then truth: eye marks / registration marks for the sealing machine's light sensor."
-  },
-  {
-   "id": 15,
-   "hook": "Why is there a little hole on the bottom of a padlock?",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 15,
-   "note": "Drain hole lets water out so the mechanism doesn't freeze or rust; also for lubrication."
-  },
-  {
-   "id": 16,
-   "hook": "Why are most pencils hexagonal?",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 16,
-   "note": "Doesn't roll off the desk, easier to make from slats with less waste, comfortable grip."
-  },
-  {
-   "id": 17,
-   "hook": "Why plane windows are always round",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 17,
-   "note": "1950s de Havilland Comet crashes: square corners concentrate stress; rounded corners spread it. Treat crash history factually and briefly."
-  },
-  {
-   "id": 18,
-   "hook": "Feel the bumps on F and J",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 18,
-   "note": "Home-row markers let touch typists find position without looking (June E. Botich patent 2002 is contested; just say they mark the home row)."
-  },
-  {
-   "id": 19,
-   "hook": "Why are tyres black?",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 19,
-   "note": "Natural rubber is off-white; carbon black added for strength, wear and UV/heat resistance (early tyres were white)."
-  },
-  {
-   "id": 20,
-   "hook": "What's the lump on your laptop charger cable?",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 20,
-   "note": "Ferrite bead/choke suppresses high-frequency electrical noise (EMI)."
-  },
-  {
-   "id": 21,
-   "hook": "Why bridges have gaps with metal teeth",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 21,
-   "note": "Expansion joints let the deck grow and shrink with temperature; steel expands about 12 mm per 100 m per 10 C."
-  },
-  {
-   "id": 22,
-   "hook": "Why the New Year's ball drops instead of rising",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 19,
-   "note": "Seasonal: air Dec 29-31. Time balls (1830s, Greenwich 1833) dropped at a set time so ships could set chronometers; Times Square ball since 1907."
-  },
-  {
-   "id": 23,
-   "hook": "Why there's a giant ball hanging inside a skyscraper",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 23,
-   "note": "Tuned mass damper (Taipei 101, about 660 tonnes) counters sway from wind and quakes."
-  },
-  {
-   "id": 24,
-   "hook": "The tiny hole next to your phone's camera",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 24,
-   "note": "Usually a secondary microphone for noise cancellation / video audio. Say 'on many phones'."
-  },
-  {
-   "id": 25,
-   "hook": "Why the London Tube map isn't to scale",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 25,
-   "note": "Harry Beck 1931/1933 diagram: straight lines, 45 degrees, even spacing; topology over geography."
-  },
-  {
-   "id": 26,
-   "hook": "Why planes dim the cabin lights to land",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 26,
-   "note": "Eyes pre-adapt to darkness in case of an evacuation; also makes floor-path lighting visible."
-  },
-  {
-   "id": 27,
-   "hook": "Those thin lines on your rear window",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 12,
-   "note": "Seasonal winter. Rear-window defroster: resistive heating wires; some double as radio antenna. No repair advice."
-  },
-  {
-   "id": 28,
-   "hook": "Why so many zippers say YKK",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Japanese maker YKK, vertically integrated, huge share of world zippers. Plain fact, no logo."
-  },
-  {
-   "id": 29,
-   "hook": "Why the milk is always at the back of the store",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Classic explanation: walk shoppers past other goods; also refrigeration/loading-dock logistics. Present both; soften."
-  },
-  {
-   "id": 30,
-   "hook": "Why coffee lids have a tiny hole",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 50,
-   "note": "Vent lets air in as liquid flows out so it pours smoothly instead of glugging."
-  },
-  {
-   "id": 31,
-   "hook": "This road plays a song when you drive on it",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Musical roads: grooves spaced to produce pitch at a set speed (Lancaster, CA; Hungary; Japan)."
-  },
-  {
-   "id": 32,
-   "hook": "Some crosswalk buttons don't do anything",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Many NYC buttons deactivated after signals were computerised (NYT 2004); in UK the 'wait' button often works. Soften, location-specific."
-  },
-  {
-   "id": 33,
-   "hook": "Why roads are slightly curved in the middle",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 50,
-   "note": "Camber/crown sheds rainwater to the sides to prevent pooling and aquaplaning."
-  },
-  {
-   "id": 34,
-   "hook": "Why some menus leave out the dollar sign",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Cornell study (2009): diners spent more when prices had no currency sign. Cite study."
-  },
-  {
-   "id": 35,
-   "hook": "Why traffic lights always put red on top",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Fixed order lets colour-blind drivers read position; red top is most visible and less likely to be blocked."
-  },
-  {
-   "id": 36,
-   "hook": "Why escalators have brushes on the sides",
-   "pillar": "hidden-features",
-   "status": "pending",
-   "priority": 50,
-   "note": "Skirt brushes/deflectors keep shoes and clothes away from the gap between step and side panel."
-  },
-  {
-   "id": 37,
-   "hook": "Why exit signs are green in the UK but red in the US",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "ISO 7010 running-man green (safe condition) vs US fire codes allowing red. Soften by state."
-  },
-  {
-   "id": 38,
-   "hook": "The secret font on every highway sign",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "US Highway Gothic / FHWA series; UK Transport typeface (Kinneir & Calvert, 1960s) built for legibility at speed."
-  },
-  {
-   "id": 39,
-   "hook": "Why lifts have mirrors",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Makes small space feel bigger, reduces boredom/perceived wait, lets wheelchair users see behind when reversing out."
-  },
-  {
-   "id": 40,
-   "hook": "Why some stores are built like a maze",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Forced path layouts expose shoppers to more products (Gruen effect / big-box layouts). Soften, no brand logos."
-  },
-  {
-   "id": 41,
-   "hook": "Road lines are longer than you think",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "US interstate dashes are typically 10 ft with 30 ft gaps (FHWA MUTCD). Speed makes them look short."
-  },
-  {
-   "id": 42,
-   "hook": "Why theme park queues zigzag",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Serpentine queues hide the true length and keep people moving so waits feel shorter (queue psychology research)."
-  },
-  {
-   "id": 43,
-   "hook": "Why phone keypads and calculators are upside down",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Bell Labs 1950s-60s tests chose 1-2-3 on top for phones; calculators inherited adding-machine layout."
-  },
-  {
-   "id": 44,
-   "hook": "Why your keyboard is QWERTY",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Sholes typewriter 1870s; separated common pairs to reduce jams is debated; telegraph-operator theory. Present as debated."
-  },
-  {
-   "id": 45,
-   "hook": "Why A4 paper is such a weird size",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Aspect ratio 1:sqrt2 keeps shape when halved; A0 = 1 square metre (ISO 216, Lichtenberg idea)."
-  },
-  {
-   "id": 46,
-   "hook": "Why movies are 24 frames per second",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Late-1920s sound film needed one fixed speed; 24 was the cheapest rate with good sound and smooth motion."
-  },
-  {
-   "id": 47,
-   "hook": "The metal box that made everything cheap",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Malcom McLean 1956; standard ISO containers (20 ft/TEU) cut loading costs dramatically."
-  },
-  {
-   "id": 48,
-   "hook": "Why train tracks are 4 feet 8 and a half inches apart",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Stephenson's gauge from colliery wagonways; Roman-chariot story is a myth or at best loose. Debunk gently."
-  },
-  {
-   "id": 49,
-   "hook": "Why the save icon is a floppy disk",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Skeuomorph from 1980s-90s storage; persists as a symbol though the object is gone."
-  },
-  {
-   "id": 50,
-   "hook": "What the numbers under a barcode are for",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Human-readable UPC/EAN digits used if the scan fails; last digit is a check digit."
-  },
-  {
-   "id": 51,
-   "hook": "Why the power button is a 1 and a 0",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Binary on/off: line and circle; IEC 60417 symbol merging I and O."
-  },
-  {
-   "id": 52,
-   "hook": "Why Ctrl+Z means undo",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Xerox PARC/Apple Lisa: Z X C V clustered by the left hand next to the modifier key; Z as last letter. Verify sources."
-  },
-  {
-   "id": 53,
-   "hook": "Why the UK dials 999 and the US dials 911",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "999 from 1937 (London): easy to dial in the dark on rotary phones and hard to dial by accident; 911 in 1968 fit the US switching system."
-  },
-  {
-   "id": 54,
-   "hook": "Why clocks go clockwise",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Sundial shadows move that way in the Northern Hemisphere where mechanical clocks were invented."
-  },
-  {
-   "id": 55,
-   "hook": "Why UK plugs are so huge",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "BS 1363 (1947): fused plug for ring-main circuits, shuttered sockets, longer earth pin opens shutters. No DIY electrical advice."
-  },
-  {
-   "id": 56,
-   "hook": "Why USB took three tries to plug in",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "USB-A was made non-reversible to keep cost low (Ajay Bhatt has said so); USB-C fixed it."
-  },
-  {
-   "id": 57,
-   "hook": "Why the @ sign was on keyboards before email",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 50,
-   "note": "Accounting 'at a price of' symbol; Ray Tomlinson chose it for email in 1971 because it was unused in names."
-  },
-  {
-   "id": 58,
-   "hook": "Why London's giant Christmas tree comes from Norway every year",
-   "pillar": "standard",
-   "status": "pending",
-   "priority": 9,
-   "note": "Seasonal, air before Dec 25. Oslo's gift to London since 1947 as thanks for WWII support; lit in Trafalgar Square early December; strung with vertical lights in Norwegian style."
-  },
-  {
-   "id": 59,
-   "hook": "Why there are bumps on the pavement at crossings",
-   "pillar": "steer",
-   "status": "pending",
-   "priority": 50,
-   "note": "Tactile paving: blister paving marks crossings for blind and partially sighted people (UK guidance); US truncated domes (ADA)."
-  },
-  {
-   "id": 60,
-   "hook": "Why cans are cylinders and not boxes",
-   "pillar": "shape",
-   "status": "pending",
-   "priority": 50,
-   "note": "Cylinders handle internal pressure, use material efficiently, are easy to form and roll on lines; the domed bottom resists pressure."
-  }
- ]
+  "note": "Topic queue for the Cut Quarter daily video. The daily task takes the pending item with the lowest priority (missing = 50), ties by list order, and marks it done with the date in the same commit as the video. Seasonal items carry a date window in their note; the weekly review may reorder (priority), add or drop items. Pillars: hidden-features, shape, steer, standard.",
+  "topics": [
+    {
+      "id": 1,
+      "hook": "One dead bulb used to kill the whole string of Christmas lights. Here's why",
+      "pillar": "hidden-features",
+      "status": "done",
+      "priority": 1,
+      "note": "Seasonal, air before Dec 25. Series circuits; shunt wire inside each mini bulb that bridges a dead filament. Air before Dec 25.",
+      "date": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "hook": "Why are train wheels shaped like cones?",
+      "pillar": "shape",
+      "status": "done",
+      "priority": 2,
+      "note": "Tapered wheel tread on a fixed axle self-centres and lets the outer wheel travel further in curves (Feynman's explanation). No flange-rubbing myth.",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "hook": "Those black dots on your windscreen aren't decoration",
+      "pillar": "hidden-features",
+      "status": "done",
+      "priority": 3,
+      "note": "Ceramic frit band: protects urethane adhesive from UV, gives a rough surface for glue, dot gradient eases the heat transition. Sources: windshield makers.",
+      "date": "2026-12-12"
+    },
+    {
+      "id": 4,
+      "hook": "Why salt stops melting ice when it gets really cold",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 4,
+      "note": "Seasonal winter. Freezing-point depression; plain rock salt loses effectiveness around -10 C / 15 F. Explain why, no DIY advice."
+    },
+    {
+      "id": 5,
+      "hook": "There's a tiny hole in every plane window. Why?",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 5,
+      "note": "Breather/bleed hole in the middle pane equalises pressure so the outer pane takes the load; reduces fogging. Sources: Boeing/airline engineers."
+    },
+    {
+      "id": 6,
+      "hook": "The tiny arrow next to your fuel gauge",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 6,
+      "note": "Arrow points to the side of the car with the fuel door. Name the source (car makers / auto press); no brand logos."
+    },
+    {
+      "id": 7,
+      "hook": "Why are Pringles shaped like a saddle?",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 7,
+      "note": "Hyperbolic paraboloid: strong in thin form, stacks neatly in a tube. Mention brand as plain fact only, no logo."
+    },
+    {
+      "id": 8,
+      "hook": "What's the tiny pocket in your jeans for?",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 8,
+      "note": "Watch pocket for pocket watches (1870s workwear); copper rivets reinforce stress points (1873 patent)."
+    },
+    {
+      "id": 9,
+      "hook": "Golf balls have dimples for a reason",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 9,
+      "note": "Dimples trip the boundary layer to turbulent, shrinking the wake and drag; smooth ball flies about half as far."
+    },
+    {
+      "id": 10,
+      "hook": "Why do coins have ridges on the edge?",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 10,
+      "note": "Reeding stopped clipping/shaving of precious-metal coins (Newton at the Royal Mint); now also helps blind users tell coins apart."
+    },
+    {
+      "id": 11,
+      "hook": "Why do soda bottles have five little feet?",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 11,
+      "note": "Petaloid base lets a thin PET bottle resist internal carbonation pressure and still stand flat."
+    },
+    {
+      "id": 12,
+      "hook": "Why there's a hole in your pen cap",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 12,
+      "note": "Many caps are vented so air can pass if swallowed (choking safety standard ISO 11540). State the fact, no medical advice."
+    },
+    {
+      "id": 13,
+      "hook": "Why stop signs are octagons",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 13,
+      "note": "Unique shape recognisable from behind and when covered in snow; US 1920s shape system (more sides = more danger)."
+    },
+    {
+      "id": 14,
+      "hook": "Those coloured squares on toothpaste tubes aren't what you think",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 14,
+      "note": "Myth (natural vs chemical) then truth: eye marks / registration marks for the sealing machine's light sensor."
+    },
+    {
+      "id": 15,
+      "hook": "Why is there a little hole on the bottom of a padlock?",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 15,
+      "note": "Drain hole lets water out so the mechanism doesn't freeze or rust; also for lubrication."
+    },
+    {
+      "id": 16,
+      "hook": "Why are most pencils hexagonal?",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 16,
+      "note": "Doesn't roll off the desk, easier to make from slats with less waste, comfortable grip."
+    },
+    {
+      "id": 17,
+      "hook": "Why plane windows are always round",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 17,
+      "note": "1950s de Havilland Comet crashes: square corners concentrate stress; rounded corners spread it. Treat crash history factually and briefly."
+    },
+    {
+      "id": 18,
+      "hook": "Feel the bumps on F and J",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 18,
+      "note": "Home-row markers let touch typists find position without looking (June E. Botich patent 2002 is contested; just say they mark the home row)."
+    },
+    {
+      "id": 19,
+      "hook": "Why are tyres black?",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 19,
+      "note": "Natural rubber is off-white; carbon black added for strength, wear and UV/heat resistance (early tyres were white)."
+    },
+    {
+      "id": 20,
+      "hook": "What's the lump on your laptop charger cable?",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 20,
+      "note": "Ferrite bead/choke suppresses high-frequency electrical noise (EMI)."
+    },
+    {
+      "id": 21,
+      "hook": "Why bridges have gaps with metal teeth",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 21,
+      "note": "Expansion joints let the deck grow and shrink with temperature; steel expands about 12 mm per 100 m per 10 C."
+    },
+    {
+      "id": 22,
+      "hook": "Why the New Year's ball drops instead of rising",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 19,
+      "note": "Seasonal: air Dec 29-31. Time balls (1830s, Greenwich 1833) dropped at a set time so ships could set chronometers; Times Square ball since 1907."
+    },
+    {
+      "id": 23,
+      "hook": "Why there's a giant ball hanging inside a skyscraper",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 23,
+      "note": "Tuned mass damper (Taipei 101, about 660 tonnes) counters sway from wind and quakes."
+    },
+    {
+      "id": 24,
+      "hook": "The tiny hole next to your phone's camera",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 24,
+      "note": "Usually a secondary microphone for noise cancellation / video audio. Say 'on many phones'."
+    },
+    {
+      "id": 25,
+      "hook": "Why the London Tube map isn't to scale",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 25,
+      "note": "Harry Beck 1931/1933 diagram: straight lines, 45 degrees, even spacing; topology over geography."
+    },
+    {
+      "id": 26,
+      "hook": "Why planes dim the cabin lights to land",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 26,
+      "note": "Eyes pre-adapt to darkness in case of an evacuation; also makes floor-path lighting visible."
+    },
+    {
+      "id": 27,
+      "hook": "Those thin lines on your rear window",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 12,
+      "note": "Seasonal winter. Rear-window defroster: resistive heating wires; some double as radio antenna. No repair advice."
+    },
+    {
+      "id": 28,
+      "hook": "Why so many zippers say YKK",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Japanese maker YKK, vertically integrated, huge share of world zippers. Plain fact, no logo."
+    },
+    {
+      "id": 29,
+      "hook": "Why the milk is always at the back of the store",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Classic explanation: walk shoppers past other goods; also refrigeration/loading-dock logistics. Present both; soften."
+    },
+    {
+      "id": 30,
+      "hook": "Why coffee lids have a tiny hole",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 50,
+      "note": "Vent lets air in as liquid flows out so it pours smoothly instead of glugging."
+    },
+    {
+      "id": 31,
+      "hook": "This road plays a song when you drive on it",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Musical roads: grooves spaced to produce pitch at a set speed (Lancaster, CA; Hungary; Japan)."
+    },
+    {
+      "id": 32,
+      "hook": "Some crosswalk buttons don't do anything",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Many NYC buttons deactivated after signals were computerised (NYT 2004); in UK the 'wait' button often works. Soften, location-specific."
+    },
+    {
+      "id": 33,
+      "hook": "Why roads are slightly curved in the middle",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 50,
+      "note": "Camber/crown sheds rainwater to the sides to prevent pooling and aquaplaning."
+    },
+    {
+      "id": 34,
+      "hook": "Why some menus leave out the dollar sign",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Cornell study (2009): diners spent more when prices had no currency sign. Cite study."
+    },
+    {
+      "id": 35,
+      "hook": "Why traffic lights always put red on top",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Fixed order lets colour-blind drivers read position; red top is most visible and less likely to be blocked."
+    },
+    {
+      "id": 36,
+      "hook": "Why escalators have brushes on the sides",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 50,
+      "note": "Skirt brushes/deflectors keep shoes and clothes away from the gap between step and side panel."
+    },
+    {
+      "id": 37,
+      "hook": "Why exit signs are green in the UK but red in the US",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "ISO 7010 running-man green (safe condition) vs US fire codes allowing red. Soften by state."
+    },
+    {
+      "id": 38,
+      "hook": "The secret font on every highway sign",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "US Highway Gothic / FHWA series; UK Transport typeface (Kinneir & Calvert, 1960s) built for legibility at speed."
+    },
+    {
+      "id": 39,
+      "hook": "Why lifts have mirrors",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Makes small space feel bigger, reduces boredom/perceived wait, lets wheelchair users see behind when reversing out."
+    },
+    {
+      "id": 40,
+      "hook": "Why some stores are built like a maze",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Forced path layouts expose shoppers to more products (Gruen effect / big-box layouts). Soften, no brand logos."
+    },
+    {
+      "id": 41,
+      "hook": "Road lines are longer than you think",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "US interstate dashes are typically 10 ft with 30 ft gaps (FHWA MUTCD). Speed makes them look short."
+    },
+    {
+      "id": 42,
+      "hook": "Why theme park queues zigzag",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Serpentine queues hide the true length and keep people moving so waits feel shorter (queue psychology research)."
+    },
+    {
+      "id": 43,
+      "hook": "Why phone keypads and calculators are upside down",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Bell Labs 1950s-60s tests chose 1-2-3 on top for phones; calculators inherited adding-machine layout."
+    },
+    {
+      "id": 44,
+      "hook": "Why your keyboard is QWERTY",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Sholes typewriter 1870s; separated common pairs to reduce jams is debated; telegraph-operator theory. Present as debated."
+    },
+    {
+      "id": 45,
+      "hook": "Why A4 paper is such a weird size",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Aspect ratio 1:sqrt2 keeps shape when halved; A0 = 1 square metre (ISO 216, Lichtenberg idea)."
+    },
+    {
+      "id": 46,
+      "hook": "Why movies are 24 frames per second",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Late-1920s sound film needed one fixed speed; 24 was the cheapest rate with good sound and smooth motion."
+    },
+    {
+      "id": 47,
+      "hook": "The metal box that made everything cheap",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Malcom McLean 1956; standard ISO containers (20 ft/TEU) cut loading costs dramatically."
+    },
+    {
+      "id": 48,
+      "hook": "Why train tracks are 4 feet 8 and a half inches apart",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Stephenson's gauge from colliery wagonways; Roman-chariot story is a myth or at best loose. Debunk gently."
+    },
+    {
+      "id": 49,
+      "hook": "Why the save icon is a floppy disk",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Skeuomorph from 1980s-90s storage; persists as a symbol though the object is gone."
+    },
+    {
+      "id": 50,
+      "hook": "What the numbers under a barcode are for",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Human-readable UPC/EAN digits used if the scan fails; last digit is a check digit."
+    },
+    {
+      "id": 51,
+      "hook": "Why the power button is a 1 and a 0",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Binary on/off: line and circle; IEC 60417 symbol merging I and O."
+    },
+    {
+      "id": 52,
+      "hook": "Why Ctrl+Z means undo",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Xerox PARC/Apple Lisa: Z X C V clustered by the left hand next to the modifier key; Z as last letter. Verify sources."
+    },
+    {
+      "id": 53,
+      "hook": "Why the UK dials 999 and the US dials 911",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "999 from 1937 (London): easy to dial in the dark on rotary phones and hard to dial by accident; 911 in 1968 fit the US switching system."
+    },
+    {
+      "id": 54,
+      "hook": "Why clocks go clockwise",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Sundial shadows move that way in the Northern Hemisphere where mechanical clocks were invented."
+    },
+    {
+      "id": 55,
+      "hook": "Why UK plugs are so huge",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "BS 1363 (1947): fused plug for ring-main circuits, shuttered sockets, longer earth pin opens shutters. No DIY electrical advice."
+    },
+    {
+      "id": 56,
+      "hook": "Why USB took three tries to plug in",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "USB-A was made non-reversible to keep cost low (Ajay Bhatt has said so); USB-C fixed it."
+    },
+    {
+      "id": 57,
+      "hook": "Why the @ sign was on keyboards before email",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 50,
+      "note": "Accounting 'at a price of' symbol; Ray Tomlinson chose it for email in 1971 because it was unused in names."
+    },
+    {
+      "id": 58,
+      "hook": "Why London's giant Christmas tree comes from Norway every year",
+      "pillar": "standard",
+      "status": "pending",
+      "priority": 9,
+      "note": "Seasonal, air before Dec 25. Oslo's gift to London since 1947 as thanks for WWII support; lit in Trafalgar Square early December; strung with vertical lights in Norwegian style."
+    },
+    {
+      "id": 59,
+      "hook": "Why there are bumps on the pavement at crossings",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 50,
+      "note": "Tactile paving: blister paving marks crossings for blind and partially sighted people (UK guidance); US truncated domes (ADA)."
+    },
+    {
+      "id": 60,
+      "hook": "Why cans are cylinders and not boxes",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 50,
+      "note": "Cylinders handle internal pressure, use material efficiently, are easy to form and roll on lines; the domed bottom resists pressure."
+    }
+  ]
 }

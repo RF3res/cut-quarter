@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Those black dots on your windshield aren't decoration. Here's what they do.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "The black band is ceramic enamel, baked into the glass edge.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "Your windshield isn't held by rubber. It's glued on with polyurethane.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "Sunlight breaks that glue down, so the black band blocks the UV.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "It also gives the glue a rough surface to grip, and hides the glue line.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "But black absorbs heat. A solid edge runs hot while the centre stays cool.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "That uneven heating can bend the glass and distort your view.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "So the band fades into dots, and the heat spreads out smoothly.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Smaller dots, gentler change.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "That's the hidden border on every windshield.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
