@@ -33,7 +33,7 @@
       "hook": "Why salt stops melting ice when it gets really cold",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 4,
+      "priority": 5,
       "note": "Seasonal winter. Freezing-point depression; plain rock salt loses effectiveness around -10 C / 15 F. Explain why, no DIY advice."
     },
     {
@@ -41,7 +41,7 @@
       "hook": "There's a tiny hole in every plane window. Why?",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 5,
+      "priority": 3,
       "note": "Breather/bleed hole in the middle pane equalises pressure so the outer pane takes the load; reduces fogging. Sources: Boeing/airline engineers."
     },
     {
@@ -49,7 +49,7 @@
       "hook": "The tiny arrow next to your fuel gauge",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 6,
+      "priority": 50,
       "note": "Arrow points to the side of the car with the fuel door. Name the source (car makers / auto press); no brand logos."
     },
     {
@@ -65,7 +65,7 @@
       "hook": "What's the tiny pocket in your jeans for?",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 8,
+      "priority": 50,
       "note": "Watch pocket for pocket watches (1870s workwear); copper rivets reinforce stress points (1873 patent)."
     },
     {
@@ -73,7 +73,7 @@
       "hook": "Golf balls have dimples for a reason",
       "pillar": "shape",
       "status": "pending",
-      "priority": 9,
+      "priority": 10,
       "note": "Dimples trip the boundary layer to turbulent, shrinking the wake and drag; smooth ball flies about half as far."
     },
     {
@@ -81,7 +81,7 @@
       "hook": "Why do coins have ridges on the edge?",
       "pillar": "shape",
       "status": "pending",
-      "priority": 10,
+      "priority": 50,
       "note": "Reeding stopped clipping/shaving of precious-metal coins (Newton at the Royal Mint); now also helps blind users tell coins apart."
     },
     {
@@ -97,7 +97,7 @@
       "hook": "Why there's a hole in your pen cap",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 12,
+      "priority": 50,
       "note": "Many caps are vented so air can pass if swallowed (choking safety standard ISO 11540). State the fact, no medical advice."
     },
     {
@@ -105,7 +105,7 @@
       "hook": "Why stop signs are octagons",
       "pillar": "shape",
       "status": "pending",
-      "priority": 13,
+      "priority": 50,
       "note": "Unique shape recognisable from behind and when covered in snow; US 1920s shape system (more sides = more danger)."
     },
     {
@@ -113,7 +113,7 @@
       "hook": "Those coloured squares on toothpaste tubes aren't what you think",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 14,
+      "priority": 9,
       "note": "Myth (natural vs chemical) then truth: eye marks / registration marks for the sealing machine's light sensor."
     },
     {
@@ -121,7 +121,7 @@
       "hook": "Why is there a little hole on the bottom of a padlock?",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 15,
+      "priority": 50,
       "note": "Drain hole lets water out so the mechanism doesn't freeze or rust; also for lubrication."
     },
     {
@@ -129,7 +129,7 @@
       "hook": "Why are most pencils hexagonal?",
       "pillar": "shape",
       "status": "pending",
-      "priority": 16,
+      "priority": 50,
       "note": "Doesn't roll off the desk, easier to make from slats with less waste, comfortable grip."
     },
     {
@@ -137,7 +137,7 @@
       "hook": "Why plane windows are always round",
       "pillar": "shape",
       "status": "pending",
-      "priority": 17,
+      "priority": 50,
       "note": "1950s de Havilland Comet crashes: square corners concentrate stress; rounded corners spread it. Treat crash history factually and briefly."
     },
     {
@@ -145,7 +145,7 @@
       "hook": "Feel the bumps on F and J",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 18,
+      "priority": 50,
       "note": "Home-row markers let touch typists find position without looking (June E. Botich patent 2002 is contested; just say they mark the home row)."
     },
     {
@@ -153,7 +153,7 @@
       "hook": "Why are tyres black?",
       "pillar": "shape",
       "status": "pending",
-      "priority": 19,
+      "priority": 50,
       "note": "Natural rubber is off-white; carbon black added for strength, wear and UV/heat resistance (early tyres were white)."
     },
     {
@@ -161,7 +161,7 @@
       "hook": "What's the lump on your laptop charger cable?",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 20,
+      "priority": 50,
       "note": "Ferrite bead/choke suppresses high-frequency electrical noise (EMI)."
     },
     {
@@ -169,7 +169,7 @@
       "hook": "Why bridges have gaps with metal teeth",
       "pillar": "shape",
       "status": "pending",
-      "priority": 21,
+      "priority": 50,
       "note": "Expansion joints let the deck grow and shrink with temperature; steel expands about 12 mm per 100 m per 10 C."
     },
     {
@@ -177,7 +177,7 @@
       "hook": "Why the New Year's ball drops instead of rising",
       "pillar": "standard",
       "status": "pending",
-      "priority": 19,
+      "priority": 15,
       "note": "Seasonal: air Dec 29-31. Time balls (1830s, Greenwich 1833) dropped at a set time so ships could set chronometers; Times Square ball since 1907."
     },
     {
@@ -185,7 +185,7 @@
       "hook": "Why there's a giant ball hanging inside a skyscraper",
       "pillar": "shape",
       "status": "pending",
-      "priority": 23,
+      "priority": 50,
       "note": "Tuned mass damper (Taipei 101, about 660 tonnes) counters sway from wind and quakes."
     },
     {
@@ -193,7 +193,7 @@
       "hook": "The tiny hole next to your phone's camera",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 24,
+      "priority": 50,
       "note": "Usually a secondary microphone for noise cancellation / video audio. Say 'on many phones'."
     },
     {
@@ -201,7 +201,7 @@
       "hook": "Why the London Tube map isn't to scale",
       "pillar": "steer",
       "status": "pending",
-      "priority": 25,
+      "priority": 50,
       "note": "Harry Beck 1931/1933 diagram: straight lines, 45 degrees, even spacing; topology over geography."
     },
     {
@@ -209,7 +209,7 @@
       "hook": "Why planes dim the cabin lights to land",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 26,
+      "priority": 50,
       "note": "Eyes pre-adapt to darkness in case of an evacuation; also makes floor-path lighting visible."
     },
     {
@@ -217,7 +217,7 @@
       "hook": "Those thin lines on your rear window",
       "pillar": "hidden-features",
       "status": "pending",
-      "priority": 12,
+      "priority": 50,
       "note": "Seasonal winter. Rear-window defroster: resistive heating wires; some double as radio antenna. No repair advice."
     },
     {
@@ -465,7 +465,7 @@
       "hook": "Why London's giant Christmas tree comes from Norway every year",
       "pillar": "standard",
       "status": "pending",
-      "priority": 9,
+      "priority": 50,
       "note": "Seasonal, air before Dec 25. Oslo's gift to London since 1947 as thanks for WWII support; lit in Trafalgar Square early December; strung with vertical lights in Norwegian style."
     },
     {
@@ -483,6 +483,70 @@
       "status": "pending",
       "priority": 50,
       "note": "Cylinders handle internal pressure, use material efficiently, are easy to form and roll on lines; the domed bottom resists pressure."
+    },
+    {
+      "id": 61,
+      "hook": "The door-close button in your lift might do nothing",
+      "pillar": "steer",
+      "status": "pending",
+      "priority": 1,
+      "note": "Many US elevators disable door-close in normal service (ADA door-open timing); it works in fire-service mode. Reported by NYT 2016 and elevator makers. Say 'many', soften by country; UK buttons usually work."
+    },
+    {
+      "id": 62,
+      "hook": "Why your microwave door has a metal mesh",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 2,
+      "note": "Holes (~1-2 mm) are far smaller than the 12 cm microwave wavelength, so the mesh acts as a Faraday shield yet lets visible light through. No safety advice."
+    },
+    {
+      "id": 63,
+      "hook": "Why foil has a shiny side and a dull side",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 4,
+      "note": "Final rolling pass runs two sheets together; side touching polished rollers is shiny, inner sides matte. Manufacturers say either side works for cooking (myth bust)."
+    },
+    {
+      "id": 64,
+      "hook": "Why jet engines have a spiral painted on the nose",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 6,
+      "note": "Spinner spiral shows ground crew the engine is turning (Rolls-Royce). Bird-deterrence claim is debated; mention as 'maybe'."
+    },
+    {
+      "id": 65,
+      "hook": "Objects in mirror are closer than they appear. Why?",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 8,
+      "note": "Passenger side mirror is convex: wider field of view, smaller image, so cars look farther. US FMVSS 111 requires the warning; UK/EU mirrors are often aspheric instead."
+    },
+    {
+      "id": 66,
+      "hook": "Those little spikes on a plane's wings",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 12,
+      "note": "Static dischargers (static wicks) bleed off static charge built up in flight to reduce radio interference."
+    },
+    {
+      "id": 67,
+      "hook": "Why plane toilets are so loud",
+      "pillar": "hidden-features",
+      "status": "pending",
+      "priority": 13,
+      "note": "Vacuum toilets: pressure difference pulls waste to a tank, using a cup of water vs gallons; saves weight. No 'sucked in' myth."
+    },
+    {
+      "id": 68,
+      "hook": "Why manhole covers are round",
+      "pillar": "shape",
+      "status": "pending",
+      "priority": 14,
+      "note": "A circle can't fall through its own hole; heavy round lids also roll and need no alignment."
     }
   ]
 }
