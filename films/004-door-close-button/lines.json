@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "That door-close button in the elevator? In America, it often does nothing.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "Here's what's really behind it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "Since 1990, a disability law has shaped how these doors behave.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "They must stay open at least three seconds, so wheelchair users can get in.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "Press close inside that window, and it can't cut it short.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "And some owners switch the button off completely.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "But firefighters turn a key, and everything changes.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "Now the doors close only while they hold that very button.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "The open button? That one does work.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "So keep pressing door-close. It might do nothing.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
