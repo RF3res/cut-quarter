@@ -488,9 +488,10 @@
       "id": 61,
       "hook": "The door-close button in your lift might do nothing",
       "pillar": "steer",
-      "status": "pending",
+      "status": "done",
       "priority": 1,
-      "note": "Many US elevators disable door-close in normal service (ADA door-open timing); it works in fire-service mode. Reported by NYT 2016 and elevator makers. Say 'many', soften by country; UK buttons usually work."
+      "note": "Many US elevators disable door-close in normal service (ADA door-open timing); it works in fire-service mode. Reported by NYT 2016 and elevator makers. Say 'many', soften by country; UK buttons usually work.",
+      "date": "2026-12-13"
     },
     {
       "id": 62,
