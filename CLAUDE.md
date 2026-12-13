@@ -24,5 +24,5 @@ Owner: Egyptian digital marketer. Faceless animated short-video channel, daily p
 
 ## Pointers
 - Channel rules, video spec, visual and voice style, Facebook publishing rule: `niche.md` (source of truth).
-- Topics: `topics.json`. Publication log: `log.csv`. Film projects: `films/NNN-slug/`. Finished videos: `videos/`.
+- Topics: `topics.json`. Prepared scripts: `scripts/` — if the chosen topic has a script there, use it (still re-check facts). Publication log: `log.csv`. Film projects: `films/NNN-slug/`. Finished videos: `videos/`.
 - Facebook is dispatched by REST (see `niche.md`); do not add videos to `facebook_queue.json`.
