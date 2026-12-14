@@ -497,7 +497,7 @@
       "id": 62,
       "hook": "Why your microwave door has a metal mesh",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 2,
       "note": "Holes (~1-2 mm) are far smaller than the 12 cm microwave wavelength, so the mesh acts as a Faraday shield yet lets visible light through. No safety advice."
     },

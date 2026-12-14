@@ -3,3 +3,4 @@ date,slug,topic,duration_s,word_count,hook_text,metricool_post_id
 2026-12-11,002-christmas-lights,One dead bulb used to kill a whole string of lights,39.7,101,ONE DEAD BULB; LIGHTS STILL ON?,buffer:6b1c2df52db604a50890a71e|6b1c2df58f298016c6519749|6b1c2df6493a6639d485b4f4;fb:dispatch-run-48842423373
 2026-12-12,003-windshield-dots,Those black dots on your windscreen,39.4,109,"BLACK DOTS ON YOUR WINDSHIELD?",buffer:6b1d3f3abc9ba00e32660756|6b1d3f3aeb81417f370a6fe4|6b1d3f3bbc9ba00e32660764;fb:dispatch-run-49010336537
 2026-12-13,004-door-close-button,The door-close button in your lift might do nothing,35.4,95,DOES THIS BUTTON DO ANYTHING?,buffer:6b1e7335cc218f1d979a799f|6b1e7335bee0e9daaed39921|6b1e73352efac0defc0d8166;fb:dispatch-run-49143832453
+2026-12-14,005-microwave-mesh,Why your microwave door has a metal mesh,36.7,104,HOLES IN YOUR MICROWAVE DOOR?,buffer:6b1fc424d2cc18851569647b|6b1fc424ce10d75d10c406a9|6b1fc425b1b8b7edcb54db3f;fb:pending
