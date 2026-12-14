@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Your microwave door has holes in it. So why don't the microwaves get out?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "Look closely at that metal mesh.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "The microwaves inside are waves about twelve centimetres long.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "The holes in the mesh are only a millimetre or two across.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "To a wave that big, a hole that small looks like solid metal.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "So the waves bounce back into the oven and keep heating your food.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "Visible light has waves over a hundred thousand times shorter.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "To light, those same holes are wide open windows.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "One mesh. Two very different worlds.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "That's why you can watch your food, while the microwaves stay in.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
