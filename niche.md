@@ -9,7 +9,7 @@
 - **Supply: thousands of topics.** Every object, sign, standard and building is a candidate. 200+ evergreen topics is easy; seasonal hooks (Christmas lights, road salt, New Year's ball, summer AC) recur every year.
 - **Low risk.** No medical, legal or financial advice, no politics, no breaking news, no characters. Facts are checkable against engineering, standards bodies, museums and manufacturers. Brands are mentioned only as facts, never with logos.
 - **Ad value.** Education & Science is the highest-paying YouTube category in 2026 datasets (median RPM about $10 long-form); tech/design/consumer-product audiences attract hardware, software and home brands. Shorts RPM is low everywhere, so the real value is reach plus later long-form or sponsorship.
-- **Clearly different from Peekside.** Peekside covers the body, danger, pets and hidden natural worlds. This channel is only about **human-made design**: objects, infrastructure, standards. No overlap in pillars, look (3D colour-coded cutaways vs Pop Art) or voice (George, warm British storyteller, vs Daniel's news-anchor baritone).
+- **Clearly different from Peekside.** Peekside covers the body, danger, pets and hidden natural worlds. This channel is only about **human-made design**: objects, infrastructure, standards. No overlap in pillars, look (3D colour-coded cutaways vs Pop Art) or voice (`am_michael` vs Peekside's Daniel).
 - **A faceless animated channel can win here.** The leading accounts are face-cam or stock-footage compilations. A clean, recognisable 3D cutaway that opens the object and colours the part that matters is a format nobody owns, and it explains mechanisms better than stock footage.
 
 ## Runners-up (scored 1–5)
@@ -53,12 +53,12 @@ Dry, precise and quietly witty, like a friendly engineer annotating a drawing. C
 
 ## Visual style
 
-**Color-Coded Mechanism** (Lemo-Opuscar `precise-mechanism`, 3D three.js): soft cel shading on a warm paper ground, each part outlined in its own colour; the parts that matter are dyed by a spreading front — yellow #E6B94F energy, grey-green #79B09F transmission, grey-violet #8A97D4 control, red-orange #E8472A the hidden detail. Real objects keep their real look and livery (see owner rules). Male British voice (George). One red stamp "THAT'S WHY" near the end.
+**Color-Coded Mechanism** (Lemo-Opuscar `precise-mechanism`, 3D three.js): soft cel shading on a warm paper ground, each part outlined in its own colour; the parts that matter are dyed by a spreading front — yellow #E6B94F energy, grey-green #79B09F transmission, grey-violet #8A97D4 control, red-orange #E8472A the hidden detail. Real objects keep their real look and livery (see owner rules). Male voice (`am_michael`). One red stamp "THAT'S WHY" near the end.
 Corner slip: small title block "CUT QUARTER · DWG nnn" bottom-left (nnn = video number).
 
 ## Voice
 
-**George** (ElevenLabs premade, warm British male, id `JBFqnCBsd6RMkjVDRZzb` — confirm with tools/list_voices.py). The owner rejected the female voice. Different timbre from Peekside's Daniel; never use Daniel.
+`am_michael` (Kokoro, American male), speed 1.0, set per line in `films/NNN-slug/lines.json`. Used on videos 001–005. The owner rejected the female voice. Never use Peekside's Daniel.
 
 ## Posting time
 
@@ -85,3 +85,6 @@ Anything the owner asks for on one video applies to every later video unless he 
 
 ## Facebook publishing rule (decided by owner 2026-12-10)
 GitHub's hourly cron never ran, so do not rely on it. For every new video: when scheduling it on Buffer, also set a send_later reminder for 1 minute before its due time. When it fires, dispatch the "Post Reel to Facebook Page" workflow (facebook.yml) via REST (gh api -X POST .../actions/workflows/facebook.yml/dispatches), confirm it succeeded, and tell the owner at once if it fails. If Facebook is missed even once, switch to: owner posts manually, agent prepares file and caption.
+
+## Quality gate and measurement
+Before scheduling any video, follow `quality.md` (technical script plus manual checklist). After publishing, do its measurement step. A failed quality check means publish nothing.

@@ -2,8 +2,8 @@
   "note": "Fill the empty values after the accounts, Metricool brand and repo exist. Until REPO, METRICOOL_BRAND_ID and ACCOUNTS are filled, the daily task runs setup only and posts nothing.",
   "REPO": "RF3res/cut-quarter",
   "CHANNEL_NAME": "Cut Quarter",
-  "VOICE_ID": "JBFqnCBsd6RMkjVDRZzb",
-  "VOICE_NAME": "George - warm British male (ElevenLabs premade; confirm with tools/list_voices.py)",
+  "VOICE_ID": "am_michael",
+  "VOICE_NAME": "am_michael - Kokoro, American male, speed 1.0",
   "ACCOUNTS": {
     "facebook": "https://www.facebook.com/cutquarter",
     "instagram": "https://www.instagram.com/cutquarter",
@@ -37,5 +37,6 @@
       "FB_PAGE_ID",
       "FB_PAGE_TOKEN"
     ]
-  }
+  },
+  "METRICS_SHEET_ID": "13ZgyzJFniRICDOhRyWg08--RK_rmvIcwqvlDLlHalds"
 }
