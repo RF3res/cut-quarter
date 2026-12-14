@@ -1,6 +1,6 @@
 # Cut Quarter — media repo
 
-Daily 30–45 s animated 3D cutaway shorts (Color-Coded Mechanism style) on the design secrets of everyday things.
+Daily 30–40 s animated 3D cutaway shorts (Color-Coded Mechanism style) on the design secrets of everyday things.
 
 - `niche.md` — niche, pillars, tone, style, voice, bios
 - `topics.json` — topic queue (lowest priority first)
@@ -9,6 +9,7 @@ Daily 30–45 s animated 3D cutaway shorts (Color-Coded Mechanism style) on the 
 - `quality.md`, `tools/quality_check.py` — checks every video must pass before publishing, and the measurement step
 - `videos/`, `covers/` — published files (raw links are used for posting)
 - `log.csv` — one row per published video
+- `metrics.csv` — per-video, per-platform numbers (see `quality.md`)
 - `reviews/latest.md` — weekly performance review
 
 The `voice` workflow and `tools/voice.py` (ElevenLabs) are not used by the current pipeline.

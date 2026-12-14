@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 WIDTH, HEIGHT = 1080, 1920
-MIN_S, MAX_S = 30.0, 45.0
+MIN_S, MAX_S = 30.0, 40.0
 TARGET_LUFS, TOL_LUFS = -14.0, 1.0
 MAX_PEAK_DB = -1.0
 
@@ -27,7 +27,7 @@ def main(path):
     results = [
         ("size", bool(video) and (video[0]["width"], video[0]["height"]) == (WIDTH, HEIGHT),
          f'{video[0]["width"]}x{video[0]["height"]}' if video else "no video"),
-        ("duration", MIN_S <= duration <= MAX_S, f"{duration:.1f}s"),
+        ("duration", MIN_S <= duration < MAX_S, f"{duration:.1f}s"),
         ("audio", bool(audio), f"{len(audio)} stream(s)"),
     ]
     if audio:
