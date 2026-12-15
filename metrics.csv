@@ -1,21 +1,25 @@
 video,platform,publish_date,duration_s,hook,snapshot_date,age_days,day7_final,views,likes,comments,shares,saves,reach,avg_watch_s,avg_watch_pct,note
-001-train-wheels,youtube,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,2026-12-14,5,no,1835,17,0,,,,,,Buffer gives no watch time for YouTube
-001-train-wheels,instagram,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,2026-12-14,5,no,1267,11,0,0,0,1070,16.79,45,
-001-train-wheels,tiktok,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,2026-12-14,5,no,1,0,0,0,,1,8.67,23,
-001-train-wheels,facebook,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,,5,no,,,,,,,,,Not available from Buffer (published through Graph API)
-002-christmas-lights,youtube,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,2026-12-14,3,no,958,11,0,,,,,,Buffer gives no watch time for YouTube
-002-christmas-lights,instagram,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,2026-12-14,3,no,1571,24,0,0,1,1245,25.32,64,
-002-christmas-lights,tiktok,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,2026-12-14,3,no,0,0,0,0,,0,0,0,
-002-christmas-lights,facebook,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,,3,no,,,,,,,,,Not available from Buffer (published through Graph API)
-003-windshield-dots,youtube,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,2026-12-14,2,no,1197,22,0,,,,,,Buffer gives no watch time for YouTube
-003-windshield-dots,instagram,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,2026-12-14,2,no,146,0,0,0,0,125,11.89,30,
-003-windshield-dots,tiktok,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,2026-12-14,2,no,3,0,0,0,,0,2.78,7,
-003-windshield-dots,facebook,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,,2,no,,,,,,,,,Not available from Buffer (published through Graph API)
-004-door-close-button,youtube,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,2026-12-14,1,no,1009,7,0,,,,,,Buffer gives no watch time for YouTube
-004-door-close-button,instagram,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,2026-12-14,1,no,861,5,0,1,0,619,16.09,45,
-004-door-close-button,tiktok,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,2026-12-14,1,no,2,0,0,0,,0,1.78,5,
-004-door-close-button,facebook,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,,1,no,,,,,,,,,Not available from Buffer (published through Graph API)
-005-microwave-mesh,youtube,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,,0,no,,,,,,,,,Metrics not updated yet
-005-microwave-mesh,instagram,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,,0,no,,,,,,,,,Metrics not updated yet
-005-microwave-mesh,tiktok,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,,0,no,,,,,,,,,Metrics not updated yet
-005-microwave-mesh,facebook,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,,0,no,,,,,,,,,Not available from Buffer (published through Graph API)
+001-train-wheels,youtube,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,2026-12-15,6,no,1835,17,0,,,,,,Buffer gives no watch time for YouTube
+001-train-wheels,instagram,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,2026-12-15,6,no,1267,11,0,0,0,1070,16.79,45,
+001-train-wheels,tiktok,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,2026-12-15,6,no,1,0,0,0,,1,8.67,23,
+001-train-wheels,facebook,2026-12-09,37.5,WHY ARE TRAIN WHEELS CONES?,,6,no,,,,,,,,,Not available from Buffer (published through Graph API)
+002-christmas-lights,youtube,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,2026-12-15,4,no,957,11,0,,,,,,Buffer gives no watch time for YouTube
+002-christmas-lights,instagram,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,2026-12-15,4,no,1572,24,0,0,1,1247,25.3,64,
+002-christmas-lights,tiktok,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,2026-12-15,4,no,0,0,0,0,,0,0,0,
+002-christmas-lights,facebook,2026-12-11,39.7,ONE DEAD BULB; LIGHTS STILL ON?,,4,no,,,,,,,,,Not available from Buffer (published through Graph API)
+003-windshield-dots,youtube,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,2026-12-15,3,no,1203,22,0,,,,,,Buffer gives no watch time for YouTube
+003-windshield-dots,instagram,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,2026-12-15,3,no,146,0,0,0,0,125,11.89,30,
+003-windshield-dots,tiktok,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,2026-12-15,3,no,3,0,0,0,,0,2.78,7,
+003-windshield-dots,facebook,2026-12-12,39.4,BLACK DOTS ON YOUR WINDSHIELD?,,3,no,,,,,,,,,Not available from Buffer (published through Graph API)
+004-door-close-button,youtube,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,2026-12-15,2,no,997,7,0,,,,,,Buffer gives no watch time for YouTube
+004-door-close-button,instagram,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,2026-12-15,2,no,1427,9,0,1,0,1054,15.83,45,
+004-door-close-button,tiktok,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,2026-12-15,2,no,3,0,0,0,,0,14.88,42,
+004-door-close-button,facebook,2026-12-13,35.4,DOES THIS BUTTON DO ANYTHING?,,2,no,,,,,,,,,Not available from Buffer (published through Graph API)
+005-microwave-mesh,youtube,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,2026-12-15,1,no,984,10,0,,,,,,
+005-microwave-mesh,instagram,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,2026-12-15,1,no,119,1,0,0,0,108,9.12,25,
+005-microwave-mesh,tiktok,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,2026-12-15,1,no,0,0,0,0,,0,0,0,
+005-microwave-mesh,facebook,2026-12-14,36.7,HOLES IN YOUR MICROWAVE DOOR?,,1,no,,,,,,,,,Not available from Buffer (published through Graph API)
+006-plane-window-hole,youtube,2026-12-15,33.3,WHY IS THERE A HOLE IN THIS WINDOW?,,0,no,,,,,,,,,Metrics not updated yet
+006-plane-window-hole,instagram,2026-12-15,33.3,WHY IS THERE A HOLE IN THIS WINDOW?,,0,no,,,,,,,,,Metrics not updated yet
+006-plane-window-hole,tiktok,2026-12-15,33.3,WHY IS THERE A HOLE IN THIS WINDOW?,,0,no,,,,,,,,,Metrics not updated yet
+006-plane-window-hole,facebook,2026-12-15,33.3,WHY IS THERE A HOLE IN THIS WINDOW?,,0,no,,,,,,,,,Not available from Buffer (published through Graph API)
