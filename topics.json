@@ -40,9 +40,10 @@
       "id": 5,
       "hook": "There's a tiny hole in every plane window. Why?",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 3,
-      "note": "Breather/bleed hole in the middle pane equalises pressure so the outer pane takes the load; reduces fogging. Sources: Boeing/airline engineers."
+      "note": "Breather/bleed hole in the middle pane equalises pressure so the outer pane takes the load; reduces fogging. Sources: Boeing/airline engineers.",
+      "date": "2026-12-15"
     },
     {
       "id": 6,
