@@ -1,0 +1,12 @@
+[
+ {"id":"v1","text":"There's a tiny hole in most plane windows. And it's meant to be there.","voice":"am_michael","speed":1.0},
+ {"id":"v2","text":"A cabin window isn't one pane. It's three.","voice":"am_michael","speed":1.0},
+ {"id":"v3","text":"The inner one you touch is just a scratch guard.","voice":"am_michael","speed":1.0},
+ {"id":"v4","text":"The hole is drilled through the middle pane.","voice":"am_michael","speed":1.0},
+ {"id":"v5","text":"In flight, the cabin is pressurised. Outside, the air is thin.","voice":"am_michael","speed":1.0},
+ {"id":"v6","text":"The hole lets cabin pressure reach the gap between the middle and outer panes.","voice":"am_michael","speed":1.0},
+ {"id":"v7","text":"So the outer pane carries the load, and the middle one stays as a backup.","voice":"am_michael","speed":1.0},
+ {"id":"v8","text":"It also lets moisture escape, so the window stays clearer.","voice":"am_michael","speed":1.0},
+ {"id":"v9","text":"Tiny hole. Two jobs.","voice":"am_michael","speed":1.0},
+ {"id":"v10","text":"That's the hole in the plane window.","voice":"am_michael","speed":1.0}
+]
