@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Foil has a shiny side and a dull side. Which one is right?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "It comes down to how foil is made.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "Thick aluminum is rolled thinner and thinner between steel rollers.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "Near the end, it's so thin it could tear on its own.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "So two sheets go through the rollers together.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "The faces touching the polished steel come out shiny.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "The faces pressed against each other come out dull.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "Same metal. Foil makers say you can cook on either side.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Except non-stick foil. Put food on the coated side, usually the dull one.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "Shiny or dull just shows which side met the steel.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
