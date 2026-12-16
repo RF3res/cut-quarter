@@ -506,9 +506,10 @@
       "id": 63,
       "hook": "Why foil has a shiny side and a dull side",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 4,
-      "note": "Final rolling pass runs two sheets together; side touching polished rollers is shiny, inner sides matte. Manufacturers say either side works for cooking (myth bust)."
+      "note": "Final rolling pass runs two sheets together; side touching polished rollers is shiny, inner sides matte. Manufacturers say either side works for cooking (myth bust).",
+      "date": "2026-12-16"
     },
     {
       "id": 64,
