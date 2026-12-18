@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Salt melts ice. Until it gets really cold.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "Then it barely works. Salt doesn't heat the ice. It changes the rules.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "Ice keeps melting and refreezing under a thin film of water.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "Salt dissolves into that film, lowering its freezing point.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "So the ice turns to slush while the film stays liquid.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "But the colder it gets, the slower salt works.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "Road agencies advise against dry rock salt below fifteen Fahrenheit.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "That's about minus ten Celsius.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "So some roads switch to calcium chloride, which works far colder.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "Salt melts ice. Until it gets really cold.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
