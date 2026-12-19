@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Those little metal rods on a plane's wings aren't antennas.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "They're static dischargers, also called static wicks.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "In flight, the plane rubs through air and builds up static charge.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "Rain, ice and dust particles add to the charge too.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "The charge needs a way out, or it jumps off in unwanted ways.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "Radios would pick up crackles and noise from the discharge.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "The wick bleeds the charge off gradually from its sharp tip.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "That gives a steady, controlled path into the air.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Less crackle on the radios, and clearer talk with air traffic control.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "So the rods are there to keep the radio clear.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
