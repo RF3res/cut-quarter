@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Those coloured squares on toothpaste tubes aren't what you think.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "A popular story says each colour means natural or chemical ingredients.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "That story isn't true.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "The square is a registration mark, printed on the tube.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "A light sensor on the filling and sealing machine reads it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "It tells the machine where each tube starts and ends.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "So the printing lines up with the crimp and the cut.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "The colour is about the machine's sensor, not the paste.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Without it, the seal could land on the wrong spot of the print.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "So the square you ignore is the machine's map.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
