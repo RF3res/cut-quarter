@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Objects in your passenger mirror are closer than they look.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "That mirror is convex, curved outwards like the back of a spoon.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "A convex mirror shows a wider view, so more of the road fits in.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "But everything in it is smaller, so cars look farther away.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "Your brain judges distance partly from the size of the image.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "A car that looks far away may actually be close.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "So US rules require a warning on the mirror.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "The warning says objects are closer than they appear.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Wider view, smaller image, and a warning. That's the trade.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "Next time, check the mirror, then check your shoulder.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

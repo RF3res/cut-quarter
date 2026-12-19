@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Why are Pringles shaped like a saddle?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "It's a hyperbolic paraboloid, a surface that curves up one way and down the other.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "That shape is strong for its thickness.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "A flat chip snaps easily, but a curved one spreads the load.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "It also stacks neatly in a tube, layer over layer.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "Each chip nests into the one below, so the stack stays tight.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "A flat crisp would slide around, or crack in the tube.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "So the shape protects the chip and fits the tube.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Sliding and cracking are the problems it solves.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "Why are Pringles shaped like a saddle? Now you know.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
