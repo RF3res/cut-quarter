@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Golf balls have dimples for a reason.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "A smooth ball flies noticeably shorter than a dimpled one.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "As the ball moves, air clings to its surface and leaves a wake behind it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "The wake is a trail of low-pressure swirling air that drags the ball back.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "Dimples trip the air into a thin turbulent layer.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "That layer clings longer, so the wake behind the ball shrinks.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "Less wake means less drag, so the ball flies farther.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "The dimples are a cheap way to cut drag.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "A little roughness, for a lot of distance.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "That's why golf balls have dimples.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
