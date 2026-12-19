@@ -58,9 +58,10 @@
       "id": 7,
       "hook": "Why are Pringles shaped like a saddle?",
       "pillar": "shape",
-      "status": "pending",
+      "status": "done",
       "priority": 7,
-      "note": "Hyperbolic paraboloid: strong in thin form, stacks neatly in a tube. Mention brand as plain fact only, no logo."
+      "note": "Hyperbolic paraboloid: strong in thin form, stacks neatly in a tube. Mention brand as plain fact only, no logo.",
+      "date": "2026-12-20"
     },
     {
       "id": 8,
@@ -74,9 +75,10 @@
       "id": 9,
       "hook": "Golf balls have dimples for a reason",
       "pillar": "shape",
-      "status": "pending",
+      "status": "done",
       "priority": 10,
-      "note": "Dimples trip the boundary layer to turbulent, shrinking the wake and drag; smooth ball flies about half as far."
+      "note": "Dimples trip the boundary layer to turbulent, shrinking the wake and drag; smooth ball flies about half as far.",
+      "date": "2026-12-23"
     },
     {
       "id": 10,
@@ -114,9 +116,10 @@
       "id": 14,
       "hook": "Those coloured squares on toothpaste tubes aren't what you think",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 9,
-      "note": "Myth (natural vs chemical) then truth: eye marks / registration marks for the sealing machine's light sensor."
+      "note": "Myth (natural vs chemical) then truth: eye marks / registration marks for the sealing machine's light sensor.",
+      "date": "2026-12-22"
     },
     {
       "id": 15,
@@ -516,25 +519,28 @@
       "id": 64,
       "hook": "Why jet engines have a spiral painted on the nose",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 6,
-      "note": "Spinner spiral shows ground crew the engine is turning (Rolls-Royce). Bird-deterrence claim is debated; mention as 'maybe'."
+      "note": "Spinner spiral shows ground crew the engine is turning (Rolls-Royce). Bird-deterrence claim is debated; mention as 'maybe'.",
+      "date": "2026-12-19"
     },
     {
       "id": 65,
       "hook": "Objects in mirror are closer than they appear. Why?",
       "pillar": "shape",
-      "status": "pending",
+      "status": "done",
       "priority": 8,
-      "note": "Passenger side mirror is convex: wider field of view, smaller image, so cars look farther. US FMVSS 111 requires the warning; UK/EU mirrors are often aspheric instead."
+      "note": "Passenger side mirror is convex: wider field of view, smaller image, so cars look farther. US FMVSS 111 requires the warning; UK/EU mirrors are often aspheric instead.",
+      "date": "2026-12-21"
     },
     {
       "id": 66,
       "hook": "Those little spikes on a plane's wings",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 12,
-      "note": "Static dischargers (static wicks) bleed off static charge built up in flight to reduce radio interference."
+      "note": "Static dischargers (static wicks) bleed off static charge built up in flight to reduce radio interference.",
+      "date": "2026-12-24"
     },
     {
       "id": 67,
@@ -548,9 +554,10 @@
       "id": 68,
       "hook": "Why manhole covers are round",
       "pillar": "shape",
-      "status": "pending",
+      "status": "done",
       "priority": 14,
-      "note": "A circle can't fall through its own hole; heavy round lids also roll and need no alignment."
+      "note": "A circle can't fall through its own hole; heavy round lids also roll and need no alignment.",
+      "date": "2026-12-25"
     }
   ]
 }

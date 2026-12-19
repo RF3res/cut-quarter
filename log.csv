@@ -7,3 +7,11 @@ date,slug,topic,duration_s,word_count,hook_text,metricool_post_id
 2026-12-15,006-plane-window-hole,There's a tiny hole in most plane windows,33.3,101,WHY IS THERE A HOLE IN THIS WINDOW?,buffer:6b21159a4bad42e4f83db63e|6b21159a3e35d76302b0488f|6b21159be3a2900c914b6efe;fb:dispatch-run-49609080390
 2026-12-16,007-foil-two-sides,Why foil has a shiny side and a dull side,34.8,103,SHINY SIDE OR DULL SIDE?,buffer:6b2267cd78083b44cb2a92eb|6b2267cdb300b6f9282adfd9|6b2267ce0a8d40d498d0033d;fb:pending
 2026-12-19,008-road-salt-cold,Why salt stops melting ice in the cold,36.8,95,WHY DOES SALT STOP WORKING?,buffer:6b2595483371caceac4ff35f|6b259549a59049041a5c0dd0|6b2595493371caceac4ff360;fb:dispatch-run-50381670229
+
+2026-12-19,009-jet-engine-spiral,Why a jet engine has a spiral on its spinner,33.0,106,THAT SPIRAL ON A JET ENGINE ISN'T DECORATION,buffer:scheduled-yt|tt|ig;fb:send_later-pending
+2026-12-20,010-pringles-saddle,Why Pringles are saddle-shaped,31.8,102,WHY ARE PRINGLES SADDLE-SHAPED?,buffer:scheduled-yt|tt|ig;fb:send_later-pending
+2026-12-21,011-mirror-closer,Convex passenger mirror makes cars look farther,35.2,105,THAT MIRROR FOOLS YOUR EYE,buffer:scheduled-yt|tt|ig;fb:send_later-pending
+2026-12-22,012-toothpaste-squares,Toothpaste coloured square is a registration mark,31.0,99,WHAT THE SQUARE ON A TUBE IS,buffer:scheduled-yt|tt|ig;fb:send_later-pending
+2026-12-23,013-golf-dimples,Why golf balls have dimples,31.3,99,WHY GOLF BALLS HAVE DIMPLES,buffer:scheduled-yt|tt|ig;fb:send_later-pending
+2026-12-24,014-static-wicks,What the rods on a plane wing are for,35.4,104,WHAT ARE THOSE WING RODS?,buffer:scheduled-yt|tt|ig;fb:send_later-pending
+2026-12-25,015-manhole-round,Why manhole covers are round,33.6,103,WHY MANHOLE COVERS ARE ROUND,buffer:scheduled-yt|tt|ig;fb:send_later-pending
