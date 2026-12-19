@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "Manhole covers are round for a simple geometry reason.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "A round lid can't fall through its own round hole.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "A square lid is wider corner to corner, so turning it can wedge its corners on the hole's edge.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "A circle has the same width in every direction.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "So it can't slip into the hole, whatever its angle.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "Round lids also roll, so workers can move them easily.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "Heavy square lids would need precise alignment to sit safely.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "A round hole is also simpler to make in the road.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Circles have no corners to chip or wear.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "That's why the manhole cover is round.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
