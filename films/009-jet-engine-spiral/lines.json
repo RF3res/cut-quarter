@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v1",
+  "text": "That spiral on a jet engine isn't decoration. It's a warning.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "Look at the cone in the middle of the fan.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "When the engine starts, the blades blur until they're hard to see.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "The spiral is painted on the spinner, so it turns with the fan.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "Turning, it becomes a moving swirl that's easy to spot.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "One glance tells ground crew: this engine is running. Stay clear.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "Some think it scares birds. That's a myth.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "Its real job is keeping people safe near the engine.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "The blades are too fast to see, so the spiral does the signalling.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v10",
+  "text": "That's why there's a spiral on the engine.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
