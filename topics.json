@@ -92,9 +92,10 @@
       "id": 11,
       "hook": "Why do soda bottles have five little feet?",
       "pillar": "shape",
-      "status": "pending",
+      "status": "done",
       "priority": 11,
-      "note": "Petaloid base lets a thin PET bottle resist internal carbonation pressure and still stand flat."
+      "note": "Petaloid base lets a thin PET bottle resist internal carbonation pressure and still stand flat.",
+      "date": "2026-12-26"
     },
     {
       "id": 12,
