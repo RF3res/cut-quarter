@@ -547,9 +547,10 @@
       "id": 67,
       "hook": "Why plane toilets are so loud",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 13,
-      "note": "Vacuum toilets: pressure difference pulls waste to a tank, using a cup of water vs gallons; saves weight. No 'sucked in' myth."
+      "note": "Vacuum toilets: pressure difference pulls waste to a tank, using a cup of water vs gallons; saves weight. No 'sucked in' myth.",
+      "date": "2026-12-27"
     },
     {
       "id": 68,
