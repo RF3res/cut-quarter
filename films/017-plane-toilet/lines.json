@@ -1,0 +1,56 @@
+[
+ {
+  "id": "v1",
+  "text": "At cruising altitude, a plane toilet is flushed by the sky.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "You'd think a loud pump does it. Up high, it doesn't.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "The air outside is far thinner than the air in the cabin.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "Press flush, and a valve opens to the holding tank.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "That difference pushes everything down the pipe, and the roar is air rushing through.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "On the ground, a vacuum pump stands in for the sky.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "It uses far less water than a home toilet, so the plane carries less.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "Patented in 1975, fitted on Boeing jets by 1982.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "So that roar is just the sky doing the flushing.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
