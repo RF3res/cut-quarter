@@ -1,0 +1,56 @@
+[
+ {
+  "id": "v1",
+  "text": "The New Year's ball is not a decoration. It's a ship's clock.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "It began as a signal for sailors, long before any party.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "In 1833, Greenwich started using a time ball above the Thames.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "At one o'clock exactly, it fell, and ships set their clocks.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "Sailors watched for the drop, because the fall itself was the signal.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "In 1907, a New York publisher wanted a show above his tower.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "Fireworks got banned, so he borrowed the time ball instead.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "That first ball was wood and iron, with 100 bulbs.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v9",
+  "text": "Today an atomic clock times it. The ball never stopped being a clock.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
