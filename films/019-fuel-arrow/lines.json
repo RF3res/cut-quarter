@@ -1,0 +1,50 @@
+[
+ {
+  "id": "v1",
+  "text": "That little arrow doesn't point at the pump. It points at your fuel door.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v2",
+  "text": "Check your gauge. The arrow shows which side the cap is on.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v3",
+  "text": "Cars put the filler on either side, and nothing else tells you which.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v4",
+  "text": "In 1986, a Ford designer named Jim Moylan pulled up on the wrong side.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v5",
+  "text": "So he wrote a memo asking for a small symbol on the dashboard.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v6",
+  "text": "It began as a little car with an oversized fuel door.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v7",
+  "text": "It became a simple arrow that other carmakers copied, though not every car has one.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "v8",
+  "text": "One memo, one arrow, and you never guess the side again.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
