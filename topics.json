@@ -50,9 +50,10 @@
       "id": 6,
       "hook": "The tiny arrow next to your fuel gauge",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 50,
-      "note": "Arrow points to the side of the car with the fuel door. Name the source (car makers / auto press); no brand logos."
+      "note": "Arrow points to the side of the car with the fuel door. Name the source (car makers / auto press); no brand logos.",
+      "date": "2026-12-28"
     },
     {
       "id": 7,
