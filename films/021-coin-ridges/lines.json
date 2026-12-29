@@ -1,0 +1,10 @@
+[
+ {"id":"v1","text":"You think the ridges on a coin are decoration. They're an alarm.","voice":"am_michael","speed":1.0},
+ {"id":"v2","text":"Old coins were made of real silver and gold, and their edges were smooth.","voice":"am_michael","speed":1.0},
+ {"id":"v3","text":"So thieves shaved a thin sliver off the edge, then spent the coin anyway.","voice":"am_michael","speed":1.0},
+ {"id":"v4","text":"Do that to enough coins, and the shavings add up.","voice":"am_michael","speed":1.0},
+ {"id":"v5","text":"In 1696, Isaac Newton joined the Royal Mint, as England recoined its silver with ridged edges.","voice":"am_michael","speed":1.0},
+ {"id":"v6","text":"Now a shaved edge broke the pattern, and anyone could see it.","voice":"am_michael","speed":1.0},
+ {"id":"v7","text":"Today's coins are cheap metal, but the ridges help you feel which coin is which.","voice":"am_michael","speed":1.0},
+ {"id":"v8","text":"The thieves are gone, but the alarm stayed.","voice":"am_michael","speed":1.0}
+]
