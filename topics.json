@@ -85,9 +85,10 @@
       "id": 10,
       "hook": "Why do coins have ridges on the edge?",
       "pillar": "shape",
-      "status": "pending",
+      "status": "done",
       "priority": 50,
-      "note": "Reeding stopped clipping/shaving of precious-metal coins (Newton at the Royal Mint); now also helps blind users tell coins apart."
+      "note": "Reeding stopped clipping/shaving of precious-metal coins (Newton at the Royal Mint); now also helps blind users tell coins apart.",
+      "date": "2026-12-31"
     },
     {
       "id": 11,
