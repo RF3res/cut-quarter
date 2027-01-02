@@ -103,9 +103,10 @@
       "id": 12,
       "hook": "Why there's a hole in your pen cap",
       "pillar": "hidden-features",
-      "status": "pending",
+      "status": "done",
       "priority": 50,
-      "note": "Many caps are vented so air can pass if swallowed (choking safety standard ISO 11540). State the fact, no medical advice."
+      "note": "Many caps are vented so air can pass if swallowed (choking safety standard ISO 11540). State the fact, no medical advice.",
+      "date": "2027-01-02"
     },
     {
       "id": 13,
