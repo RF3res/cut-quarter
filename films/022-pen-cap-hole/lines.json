@@ -1,0 +1,11 @@
+[
+ {"id":"v1","text":"You think the hole in a pen cap lets the ink breathe. It's an airway.","voice":"am_michael","speed":1.0},
+ {"id":"v2","text":"A small cap is easy to swallow, and it can lodge in the windpipe.","voice":"am_michael","speed":1.0},
+ {"id":"v3","text":"A plain cap would seal that airway completely.","voice":"am_michael","speed":1.0},
+ {"id":"v4","text":"So the safety standard ISO 11540 asks for caps with a vent, or caps too big to swallow.","voice":"am_michael","speed":1.0},
+ {"id":"v5","text":"Air can still squeeze through the hole.","voice":"am_michael","speed":1.0},
+ {"id":"v6","text":"That buys time until help arrives.","voice":"am_michael","speed":1.0},
+ {"id":"v7","text":"The standard dates from 1993, and it covers pens that children may use.","voice":"am_michael","speed":1.0},
+ {"id":"v8","text":"It isn't foolproof, but it leaves a path for air.","voice":"am_michael","speed":1.0},
+ {"id":"v9","text":"The hole isn't for the ink. It's for the air.","voice":"am_michael","speed":1.0}
+]
